@@ -43,7 +43,7 @@ export default async function Home() {
             <Kindle />
           </div>
         </div>
-        <div className="h-min basis-1/1 lg:flex items-start pb-5 min-w-0 max-w-full bg-amber-300">          
+        <div className="h-min basis-1/1 lg:flex items-start pb-5 min-w-0 max-w-full">          
           <div className="basis-3/10 mt-3">
             <div className="bg-maincol mt-1 p-2 border-3 border-dashed border-(--color-bordercol)">
               <div className="flex w-full justify-items-center">
@@ -99,7 +99,7 @@ export default async function Home() {
               </div>
             </div>
           </div>
-          <div className="lg:ml-3 flex-1 min-w-0 bg-amber-100">
+          <div className="lg:ml-3 flex-1 min-w-0">
             <div className="bg-maincol mt-4 border-3 border-dashed border-(--color-bordercol) h-min overflow-hidden mb-10">
               <p className="text-4xl  font-[grapeSoda] text-center mt-4">~ welcome ~</p>
 
