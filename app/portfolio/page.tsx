@@ -11,13 +11,17 @@ export default function portfolio(){
     const nodeRef = useRef(null);
 
     return(
-        <div className="w-full h-screen main bg">
+        <div className="w-full h-screen main bg fixed">
             <div className="casewrapper">
                 <div className="caseheader">
                 </div>
                 <div className="case">
                 </div>
             </div>
+            {/*<div className="corkboard mr-10 mt-10 ml-auto">
+                hi
+            </div>*/}
+            
             <Draggable nodeRef={nodeRef}>
                 <div className="file absolute" id="software" ref={nodeRef}>
                     <img className="fileimg" src="https://cdn.hackclub.com/01a234ef-e887-751b-8062-d6fe05b14251/SoftwareFile.png" alt="File folder labeled 'Software'" width={500} height={450} draggable={false} />
