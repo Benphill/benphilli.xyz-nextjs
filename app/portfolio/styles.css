@@ -1,6 +1,78 @@
+@media (prefers-color-scheme: dark) {
+    :root {
+        --portback1: #412711;
+        --portback2: #2f1a07;
+    }
+}
+
 .main {
-    /*background-image: url(/space2.png);
+    background-image: url("https://cdn.hackclub.com/01a237a1-a634-7de7-8638-7bcbfcc3425d/pexels-allecgomes-6885094.jpg");
     background-size: cover;
-    image-rendering: pixelated;*/
-    background-color: white;
+    background: repeating-linear-gradient( 45deg, var(--portback1), var(--portback1) 4em, var(--portback2) 4em, var(--portback2) 8em);
+    
+    z-index: -100;
+}
+
+.casewrapper {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    margin-top: auto;
+    margin-bottom: auto;
+    top: 0;
+    bottom: 0;
+    height: 70%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.case {
+    /*background-color: var(--color-amber-100);*/
+    padding: 2%;
+    flex: 1;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+
+.caseheader {
+    position: relative;
+    /*background-color: var(--color-amber-100);*/
+    width: 12.5%;
+    height: 40px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+/*.caseheader:before {
+    content:"";
+    display: block;
+    background-color: pink;
+    width: 22.5%;
+    height: 40px;
+    position: relative;
+    z-index: 1;
+}*/
+
+.file {
+    cursor: move;
+    user-select: none;
+}
+
+#software {
+    top: 25%;
+    left: 25%;
+    rotate: -13deg;
+}
+#hardware {
+    top: 25%;
+    left: 40%;
+    rotate: 5deg;
+}
+
+.fileimg {
+    filter:blur()
 }
