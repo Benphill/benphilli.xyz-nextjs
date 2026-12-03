@@ -1,15 +1,15 @@
 @media (prefers-color-scheme: dark) {
     :root {
-        --portback1: #412711;
-        --portback2: #2f1a07;
+        --portback1: #D3BDA2;
+        --portback2: #FAEAD1;
     }
 }
 
 .main {
     /*background-image: url("https://cdn.hackclub.com/01a237a1-a634-7de7-8638-7bcbfcc3425d/pexels-allecgomes-6885094.jpg");*/
     background-size: cover;
-    background: repeating-linear-gradient( 45deg, var(--portback1), var(--portback1) 4em, var(--portback2) 4em, var(--portback2) 8em);
-    
+    /*background: repeating-linear-gradient( 45deg, var(--portback1), var(--portback1) 4em, var(--portback2) 4em, var(--portback2) 8em);*/
+    background-color: var(--portback2);
     z-index: -100;
 }
 
@@ -60,16 +60,19 @@
 .file {
     cursor: move;
     user-select: none;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
 }
 
 #software {
     top: 25%;
-    left: 25%;
+    right: 15%;
     rotate: -13deg;
 }
 #hardware {
     top: 25%;
-    left: 40%;
+    right: -3%;
     rotate: 5deg;
 }
 
@@ -85,4 +88,48 @@
     border: 30px solid;
     border-image: url(/borders/frame4full.png) 30 round;
 
+}
+
+.blueprint {
+    width: 50%;
+    box-shadow: 10px 10px;
+}
+
+.grid {
+    width: 100%;
+    height: 100%;
+    background-image: url(/grideffect.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    image-rendering: pixelated;
+}
+
+.info {
+    width: 60%;
+    height: 10%;
+}
+
+.leftside {
+    width: 50%;
+}
+
+.chalkboard {
+    border: 20px solid;
+    border-color: rgb(72, 72, 72);
+    border-style: inset;
+    box-shadow: 10px 10px;
+}
+
+.chalkboard img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.broider {
+    border-image:  url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAYAAAAcaxDBAAAB70lEQVR4Xu3UMW4DMAwEweT/j06aQwo5kEBwt7upXIj0gjD8/VWo779PhehBYT0orAeF9aCwHhTWg8J6UFgPCutBYT0orAeF9aCwHhTWg8KIg/78ffof8R0ktXc1HGqgQO1dDYcaKFB7V8OhBgrU3tVwnIGvned727Tn9f5qNRzToPO9bdrzen+1Go5p0PneNu15vb9aDcc06Hxvm/a83l+thutTDwrrQWE9KMw4KPonL1D70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl4UaDFD70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl4UaDFD70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl4UaDFD70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl4UaDFD70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl4UaDFD70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl4UaDFD70GWhBgPUPnRZqMEAtQ9dFmowQO1Dl1UPiusvFNaDwoiDTv/kz/e2ac/r/dVqOKZB53vbtOf1/mo1HNOg871t2vN6f7UajmnQ+d427Xm9v1oNxxl0Ir6DpPauhkMNFKi9q+FQAwVq72o41ECB2rsark89KKwHhfWgsB4U1oPCelBYDwrrQWE9KKwHhfWgsB4U1oPCelBYDwr7BWiDYFVDKgwBAAAAEGRlQkcyQTA5MjY2M0I3NzZEQjQzz1nxgwAAAABJRU5ErkJggg==") 28 /  28px / 0 round;
+    border-width:  28px;
+    border-style:  solid;
 }
