@@ -97,12 +97,11 @@ body {
 .airmail {
   color: black;
   background: #fefefe;
-  padding: 15px;
   border-image-slice: 12;
   border-image-width: 12px;
-  border-style: solid;
   border-color: transparent;
   border-image-source: repeating-linear-gradient(-45deg, #d22f47 0px 10px, transparent 10px 20px, #315f9b 20px 30px, transparent 30px 40px);
+  border-radius: 50px;
 }
 
 .notepaper {

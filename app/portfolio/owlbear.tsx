@@ -1,6 +1,8 @@
-export default function owlbearPage() {
+import "./styles.css"
+
+export default function OwlbearPage() {
     return (
-        <div className="w-30 h-60 bg-[#cacaca]">
+        <div className="pageinfo w-full h-full bg-[#f2f2f2] airmail">
             
         </div>
     )

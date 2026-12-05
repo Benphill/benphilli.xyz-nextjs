@@ -5,41 +5,50 @@ import Image from "next/image"
 import Draggable from 'react-draggable';
 import React, { useRef } from 'react';
 import { DraggableCore } from 'react-draggable';
-import ImageMarquee from "../buttonscroll";
-import owlbearPage from "./owlbear";
-
-var hardwareopen = false;
-var softwareopen = true;
+import OwlbearPage from "./owlbear";
+let ztrack = 3;
 
 export default function portfolio(){
 
     const nodeRef = useRef(null);
     const [showHardware, setShowHardware] = React.useState(false);
+    
 
     function handleHardwareClick() {
         setShowHardware(true);
         console.log("hardware clicked")
     }
 
+    function adjustZ({id}: {id: string}) {
+        document.getElementById(id)!.style.zIndex = String(ztrack)
+        ztrack++
+        console.log(ztrack)
+    }
 
     return(
         <div className="w-full h-screen main bg fixed flex">
-            {/*@ts-expect-error*/}
-            <owlbearPage />
-            <div className="absolute">{showHardware && <ImageMarquee />}</div>
-            <Draggable nodeRef={nodeRef}>
+            <div className="paper absolute w-[60%] h-[50%] z-{ztrack}" id="owlbear">
+                <OwlbearPage />
+            </div>
+            
+            <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "owlbear"})}>
+                <div className="paper absolute w-[40%] h-[80%] z-{ztrack}">
+                    {showHardware && <OwlbearPage />}
+                </div>
+            </Draggable>
+            <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "software"})}>
                 <div className="file absolute flex" id="software" ref={nodeRef}>
                     <img className="fileimg" src="https://cdn.hackclub.com/01a234ef-e887-751b-8062-d6fe05b14251/SoftwareFile.png" alt="File folder labeled 'Software'" width={500} height={450} draggable={false} />
                 </div>
             </Draggable>
-            <Draggable nodeRef={nodeRef}>
+            <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "hardware"})}>
                 <div className="file absolute" id="hardware" ref={nodeRef}>
                     <img className="fileimg" src="https://cdn.hackclub.com/01a234ef-d412-70dd-9b10-7e6f0baad887/HardwareFile.png" alt="File folder labeled 'Hardware'" width={500} height={450} draggable={false} />
-                    <div className="flex h-20 w-30 -translate-x-40 font-[grapeSoda] text-5xl place-items-center justify-center ff6-2" id="hardwarebutton" onClick={handleHardwareClick}>Open</div>
+                    <div className="flex h-20 w-30 -translate-x-40 font-[grapeSoda] text-5xl place-items-center justify-center ff6-2 cursor-pointer" id="hardwarebutton" onClick={handleHardwareClick}>Open</div>
                 </div>
             </Draggable>
             <div className="leftside flex">
-                <img src={'/chalk.png'} className="absolute w-30 left-[4%] top-[60%] -rotate-50"></img>
+                <img src={'/chalk.png'} className="absolute w-30 left-[4%] top-[60%] -rotate-50 z-1"></img>
                 <div className="chalkboard bg-[#111111] w-full h-[60%] flex flex-col mb-20 ml-35 mr-35 mt-auto">
                     <a className="text-white ml-3" href="/home">Back Home</a>
                     <div className="grow min-h-0 w-full">
