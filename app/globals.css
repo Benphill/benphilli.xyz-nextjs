@@ -96,11 +96,10 @@ body {
 
 .airmail {
   color: black;
-  background: #fefefe;
-  border-image-slice: 12;
-  border-image-width: 12px;
-  border-color: transparent;
-  border-image-source: repeating-linear-gradient(-45deg, #d22f47 0px 10px, transparent 10px 20px, #315f9b 20px 30px, transparent 30px 40px);
+  border: 24px solid transparent;
+  background:
+    linear-gradient(#fefefe, #fefefe) padding-box,
+    repeating-linear-gradient(45deg, #d22f47 0px 20px, #fefefe 20px 40px, #315f9b 40px 60px, #fefefe 60px 80px) border-box;
   border-radius: 50px;
 }
 

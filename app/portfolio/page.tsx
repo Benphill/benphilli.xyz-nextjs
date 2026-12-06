@@ -27,7 +27,7 @@ export default function portfolio(){
 
     return(
         <div className="w-full h-screen main bg fixed flex">
-            <div className="paper absolute w-[60%] h-[50%] z-{ztrack}" id="owlbear">
+            <div className="absolute w-[800px] h-[500px] z-{ztrack}" id="owlbear">
                 <OwlbearPage />
             </div>
             
@@ -57,7 +57,7 @@ export default function portfolio(){
                 </div>
             </div>
             <div className=" blueprint bg-[#113A99] mr-10 ml-auto mt-10 mb-10 border-4 border-white">
-                <div className="grid">
+                <div className="grideffect grid">
                     <div className="info mb-0 mt-auto ml-0 mr-auto bg-[#113A99] border-white border-t-4 border-r-4 flex-col">
                         <div className="h-1/2 border-b-4 border-white">
                             <p className="ml-5 mt-auto mb-auto font-[grapeSoda] text-white text-4xl align-middle">

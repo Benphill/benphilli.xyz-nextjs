@@ -101,7 +101,7 @@
     box-shadow: 10px 10px;
 }
 
-.grid {
+.grideffect {
     width: 100%;
     height: 100%;
     background-image: url(/grideffect.png);
@@ -140,6 +140,3 @@
     border-style:  solid;
 }
 
-.pageinfo {
-    border-radius: 8rem;
-}
