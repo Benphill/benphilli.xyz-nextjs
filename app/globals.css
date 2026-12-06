@@ -53,6 +53,11 @@
   src: url(/emilio.ttf);
 }
 
+@font-face {
+  font-family: nerdlol;
+  src: url(/JBSB.ttf);
+}
+
 body {
   /* background-image: url(/waterbg.jpg);*/
   background-color: var(--background);

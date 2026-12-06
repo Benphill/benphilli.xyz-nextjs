@@ -6,17 +6,40 @@ import Draggable from 'react-draggable';
 import React, { useRef } from 'react';
 import { DraggableCore } from 'react-draggable';
 import OwlbearPage from "./owlbear";
+import WebsitePage from "./benphilli";
 let ztrack = 3;
 
 export default function portfolio(){
 
     const nodeRef = useRef(null);
     const [showHardware, setShowHardware] = React.useState(false);
+    const [showSoftware, setShowSoftware] = React.useState(false);
     
 
     function handleHardwareClick() {
         setShowHardware(true);
         console.log("hardware clicked")
+        let hardwareitems = document.getElementsByClassName("hardwarepage") as HTMLCollectionOf<HTMLElement>
+
+        for (let i = 0; i < hardwareitems.length; i++) {
+            hardwareitems.item(i)!.style.left = (String(200+i*20) + "px")
+            hardwareitems.item(i)!.style.top = (String(200+i*20) + "px")
+            hardwareitems.item(i)!.style.zIndex = String(ztrack)
+            ztrack++
+        }
+    }
+
+    function handleSoftwareClick() {
+        setShowSoftware(true);
+        console.log("software clicked")
+        let items = document.getElementsByClassName("softwarepage") as HTMLCollectionOf<HTMLElement>
+
+        for (let i = 0; i < items.length; i++) {
+            items.item(i)!.style.left = (String(200+i*20) + "px")
+            items.item(i)!.style.top = (String(200+i*20) + "px")
+            items.item(i)!.style.zIndex = String(ztrack)
+            ztrack++
+        }
     }
 
     function adjustZ({id}: {id: string}) {
@@ -27,20 +50,26 @@ export default function portfolio(){
 
     return(
         <div className="w-full h-screen main bg fixed flex">
-            <div className="absolute w-[800px] h-[500px] z-{ztrack}" id="owlbear">
-                <OwlbearPage />
-            </div>
-            
+
             <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "owlbear"})}>
-                <div className="paper absolute w-[40%] h-[80%] z-{ztrack}">
+                <div className="hardwarepage absolute w-200 h-125 z-{ztrack}" id="owlbear">
                     {showHardware && <OwlbearPage />}
                 </div>
             </Draggable>
+
+            <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "benphilli"})}>
+                <div className="hardwarepage absolute w-200 h-125 z-{ztrack}" id="benphilli">
+                    {showSoftware && <WebsitePage />}
+                </div>
+            </Draggable>
+
             <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "software"})}>
                 <div className="file absolute flex" id="software" ref={nodeRef}>
                     <img className="fileimg" src="https://cdn.hackclub.com/01a234ef-e887-751b-8062-d6fe05b14251/SoftwareFile.png" alt="File folder labeled 'Software'" width={500} height={450} draggable={false} />
+                    <div className="flex h-20 w-30 -translate-x-40 font-[grapeSoda] text-5xl place-items-center justify-center ff6-2 cursor-pointer" id="hardwarebutton" onClick={handleSoftwareClick}>Open</div>
                 </div>
             </Draggable>
+
             <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "hardware"})}>
                 <div className="file absolute" id="hardware" ref={nodeRef}>
                     <img className="fileimg" src="https://cdn.hackclub.com/01a234ef-d412-70dd-9b10-7e6f0baad887/HardwareFile.png" alt="File folder labeled 'Hardware'" width={500} height={450} draggable={false} />

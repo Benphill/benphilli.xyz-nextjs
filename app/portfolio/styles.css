@@ -66,9 +66,10 @@
     z-index: 2;
 }
 
-.paper {
+.hardwarepage {
     cursor: move;
     z-index: 2;
+    left: -1000px;
 }
 
 #software {
@@ -101,10 +102,24 @@
     box-shadow: 10px 10px;
 }
 
+.basicshadow {
+    box-shadow: 8px 8px;
+}
+
 .grideffect {
     width: 100%;
     height: 100%;
     background-image: url(/grideffect.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    image-rendering: pixelated;
+}
+
+.grideffectdark {
+    width: 100%;
+    height: 100%;
+    background-image: url(/grideffectdark.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -140,3 +155,13 @@
     border-style:  solid;
 }
 
+.projectimg {
+    background-image: url("/screenshot.png");
+    background-size: cover;
+    background-position: center;
+    filter: grayscale();
+}
+
+.projectimg:hover {
+    filter: none;
+}
