@@ -30,20 +30,29 @@ body {
 
 .subheading {
     color: whitesmoke;
+    margin-bottom: 1em;
 }
 
 .collage {
-    height: 15em;
-    width: 100%;
-    margin-top: 1em;
+    height: 250px;
+    max-width: 100%;
+
     display: flex;
     justify-content: flex-start;
 }
 
 .collage img {
-    filter:grayscale()
+    filter:grayscale();
+    flex: 1 1;
+    height:250px;
+    object-fit: cover;
+    min-width: 0;
 }
 
 .collage img:hover {
     filter:none
+}
+
+.low {
+    object-position: 80% 100%;
 }
