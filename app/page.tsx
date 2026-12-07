@@ -29,7 +29,7 @@ export default async function opening() {
                 <hr className="border-t-3 ml-5 mr-5 mb-3 mt-3" />
                 <div className="font-[Typewriter] ml-5 mr-5">
                     If you choose to continue, what you will bear witness to is an ongoing project of mine that has taken far too long for what little's currently there. for such a simple personal site, it's truly remarkable how strange my priorities can be in adding things to it.
-                    <h1 className="font-[TypewriterBold] mt-5 text-center text-xl">Currently, only the blog and main pages are directly accessible.</h1>
+                    <h1 className="font-[TypewriterBold] mt-5 text-center text-xl">Currently, only the main, blog, and portfolio pages are directly accessible.</h1>
                 </div>
                 
                 <div className="flex">

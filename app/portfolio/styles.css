@@ -72,13 +72,19 @@
     left: -1000px;
 }
 
+.softwarepage {
+    cursor: move;
+    z-index: 2;
+    left: -1000px;
+}
+
 #software {
-    top: 25%;
+    top: 15%;
     right: 15%;
     rotate: -13deg;
 }
 #hardware {
-    top: 25%;
+    top: 15%;
     right: -3%;
     rotate: 5deg;
 }

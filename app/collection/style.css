@@ -1,0 +1,49 @@
+body {
+    background-color: black;
+}
+
+.intro17776 p {
+    width: 92%;
+    margin: 25px auto;
+    font-size: 1.25rem;
+    font-family: Arial, Helvetica, sans-serif !important;
+    line-height: 1.6;
+}
+
+.Ten {
+    color: #92ff92;
+    padding-left: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.JUICE {
+    color: #ffea02;
+    padding-left: 20%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Nine {
+    color: #ff6767;
+    padding-left: 10%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.subheading {
+    color: whitesmoke;
+}
+
+.collage {
+    height: 15em;
+    width: 100%;
+    margin-top: 1em;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.collage img {
+    filter:grayscale()
+}
+
+.collage img:hover {
+    filter:none
+}

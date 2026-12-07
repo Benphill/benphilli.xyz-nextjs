@@ -22,8 +22,8 @@ export default function portfolio(){
         let hardwareitems = document.getElementsByClassName("hardwarepage") as HTMLCollectionOf<HTMLElement>
 
         for (let i = 0; i < hardwareitems.length; i++) {
-            hardwareitems.item(i)!.style.left = (String(200+i*20) + "px")
-            hardwareitems.item(i)!.style.top = (String(200+i*20) + "px")
+            hardwareitems.item(i)!.style.left = String(25+i*5) + "%"
+            hardwareitems.item(i)!.style.top = (String(25+i*5) + "%")
             hardwareitems.item(i)!.style.zIndex = String(ztrack)
             ztrack++
         }
@@ -58,7 +58,7 @@ export default function portfolio(){
             </Draggable>
 
             <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "benphilli"})}>
-                <div className="hardwarepage absolute w-200 h-125 z-{ztrack}" id="benphilli">
+                <div className="softwarepage absolute w-200 h-125 z-{ztrack}" id="benphilli">
                     {showSoftware && <WebsitePage />}
                 </div>
             </Draggable>
