@@ -14,6 +14,6 @@ Perpetually unfinished, this site is basically just a sandbox to share my passio
 - [X] Blog
 - [ ] About Me
 - [ ] Obsessions
-- [ ] Portfolio
+- [X] Portfolio
 - [ ] Guestbook
 - [ ] Random Fiddling (Never finished)
