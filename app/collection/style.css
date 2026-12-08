@@ -1,4 +1,4 @@
-body {
+.main {
     background-color: black;
 }
 
@@ -50,9 +50,10 @@ body {
 }
 
 .collage img:hover {
-    filter:none
+    filter:none;
+    object-fit: contain;
 }
 
 .low {
-    object-position: 80% 100%;
+    object-position: 50% 100%;
 }

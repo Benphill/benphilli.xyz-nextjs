@@ -67,6 +67,9 @@ export default async function Home() {
               <Link href="/portfolio" className="hover:text-shadow-[0px_0px_2px_#500724]">
                 portfolio <span className="font-[grapeSoda]">NEW!</span> <br />
               </Link>
+              <Link href="/collection" className="hover:text-shadow-[0px_0px_2px_#500724]">
+                collection (interests) <span className="font-[grapeSoda]">NEW!</span> <br />
+              </Link>
               <p title="Coming soon" /*href="/obsessions"*/ className="hover:text-shadow-[0px_0px_2px_#500724]">
                 obsessions<Image src="/clock-1.png" alt="Clock" width={20} height={20} className="float-right"/>
               </p>
