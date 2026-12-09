@@ -26,20 +26,19 @@ export default async function BlogPage() {
     
     return (
       <div className="w-full h-screen bg-white">
-        
           <div className="w-full flex justify-center absolute top-0 bg-white">
             <Link href="/home" className="font-[grapeSoda] text-2xl ml-auto mr-auto">
               Home
             </Link>
-            <p className="font-[grapeSoda] line-through text-2xl ml-auto mr-auto">
-              Obsessions
-            </p>
-            <p className="font-[grapeSoda] line-through text-2xl ml-auto mr-auto">
-              Guestbook
-            </p>
-            <p className="font-[grapeSoda] line-through text-2xl ml-auto mr-auto">
-              Gallery
-            </p>
+            <Link href="/portfolio" className="font-[grapeSoda] text-2xl ml-auto mr-auto">
+              Portfolio
+            </Link>
+            <Link href="/collection" className="font-[grapeSoda] text-2xl ml-auto mr-auto">
+              Collection
+            </Link>
+            <Link href="/credits" className="font-[grapeSoda] text-2xl ml-auto mr-auto">
+              Credits
+            </Link>
           </div>
           <PostSelector posts={allPosts} />
         </div>

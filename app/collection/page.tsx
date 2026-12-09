@@ -2,8 +2,8 @@ import "./style.css"
 
 export default function CollectionPage() {
     return (
-        <div className="flex-col main w-full h-full flex">
-            <div className="intro177776 mt-10">
+        <div className="flex-col maincollections w-full h-full flex">
+            <div className="intro177776 mt-10 mb-5">
                 <p className="Nine">Where are we?</p>
                 <p className="JUICE">idk but whoever this is seems cool</p>
                 <p className="JUICE">wait</p>
@@ -13,7 +13,7 @@ export default function CollectionPage() {
             <div className="w-full h-150 overflow-clip">
                 <img src="/mountceleste.gif" className="mt-10 ml-auto mr-auto w-full cover grayscale"></img>
             </div>
-            <div className="border-t-3 flex-col w-full h-full mt-10">
+            <div className="border-t-3 flex-col w-full h-full">
                 <div className="subheading flex ml-5 font-[nerdlol]">
                     games <hr className="w-full mt-auto mb-auto ml-5 mr-5 border-t-4 border-dotted" />
                 </div>

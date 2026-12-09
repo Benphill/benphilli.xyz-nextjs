@@ -49,7 +49,7 @@ export default function portfolio(){
     }
 
     return(
-        <div className="w-full h-screen main bg fixed flex">
+        <div className="w-full h-screen mainport bg fixed flex">
 
             <Draggable nodeRef={nodeRef} onStart={() => adjustZ({id: "owlbear"})}>
                 <div className="hardwarepage absolute w-200 h-125 z-{ztrack}" id="owlbear">

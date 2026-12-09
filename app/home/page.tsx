@@ -58,9 +58,6 @@ export default async function Home() {
                 <p className="text-3xl font-[grapeSoda]">~ navigation</p>
                 <Image src="https://web.archive.org/web/20060309092017if_/http://www.geocities.com/dazed_mirage/flowerpuffspin.gif" alt="flower spin" width={20} height={20} className="h-[20px] mt-auto mb-auto mr-auto ml-2"/>
               </div>
-              <Link href="/" className="hover:text-shadow-[0px_0px_2px_#500724]">
-                home <br />
-              </Link>
               <Link href="/blogv2" className="hover:text-shadow-[0px_0px_2px_#500724]">
                 blog <br />
               </Link>
@@ -69,6 +66,9 @@ export default async function Home() {
               </Link>
               <Link href="/collection" className="hover:text-shadow-[0px_0px_2px_#500724]">
                 collection (interests) <span className="font-[grapeSoda]">NEW!</span> <br />
+              </Link>
+              <Link href="/credits" className="hover:text-shadow-[0px_0px_2px_#500724]">
+                credits <span className="font-[grapeSoda]">NEW!</span> <br />
               </Link>
               <p title="Coming soon" /*href="/obsessions"*/ className="hover:text-shadow-[0px_0px_2px_#500724]">
                 obsessions<Image src="/clock-1.png" alt="Clock" width={20} height={20} className="float-right"/>

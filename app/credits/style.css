@@ -1,0 +1,33 @@
+@media (prefers-color-scheme: dark) {
+    :root {
+        --creditback1: #ecf7fa;
+        --creditback2: #699ce9;
+    }
+}
+
+.maincredits {
+    background-image: url("https://cdn.hackclub.com/01a25768-b7c5-7081-96f4-892e730f2e14/bliss.gif");
+    background-size: cover;
+}
+
+.creditsborder {
+    width: 60%;
+    height: 60%;
+    margin: auto;
+    background: repeating-linear-gradient( 45deg, var(--creditback1), var(--creditback1) 4em, var(--creditback2) 4em, var(--creditback2) 8em);
+    display: flex;
+}
+
+.credits {
+    background-color: white;
+    margin: 10px;
+    flex: 1;
+}
+
+.reslist {
+    list-style-type: square;
+}
+
+.reslist li:not(:first-child) {
+    margin-top: 10px;
+}

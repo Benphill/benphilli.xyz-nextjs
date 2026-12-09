@@ -58,6 +58,11 @@
   src: url(/JBSB.ttf);
 }
 
+@font-face {
+  font-family: augie;
+  src: url(/augiepixel.ttf);
+}
+
 body {
   /* background-image: url(/waterbg.jpg);*/
   background-color: var(--background);

@@ -1,4 +1,4 @@
-.main {
+.maincollections {
     background-color: black;
 }
 
@@ -31,12 +31,12 @@
 .subheading {
     color: whitesmoke;
     margin-bottom: 1em;
+    margin-top: 50px;
 }
 
 .collage {
     height: 250px;
     max-width: 100%;
-
     display: flex;
     justify-content: flex-start;
 }
