@@ -13,5 +13,5 @@ export async function getSignsById(id: SelectSign['id']): Promise<
 }
 
 export async function getAllSigns(){
-    return db.select().from(guestbookTable);
+    return db.select().from(guestbookTable).orderBy(guestbookTable.id);
 }

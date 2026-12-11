@@ -1,4 +1,4 @@
-import { pgTable, serial, text, timestamp, integer } from "drizzle-orm/pg-core";
+import { pgTable, serial, text, timestamp, integer, date } from "drizzle-orm/pg-core";
 
 export const posts = pgTable("posts", {
   id: serial("id").primaryKey(),
@@ -13,6 +13,7 @@ export const guestbookTable = pgTable("guestbook", {
   id: serial("id").primaryKey(),
   name: text("name").notNull(),
   text: text("text").notNull(),
+  timesigned: date("timesigned").notNull().defaultNow()
 });
 
 export type Post = typeof posts.$inferSelect;
