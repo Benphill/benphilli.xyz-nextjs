@@ -9,5 +9,14 @@ export const posts = pgTable("posts", {
   likes: integer("likes"),
 });
 
+export const guestbookTable = pgTable("guestbook", {
+  id: serial("id").primaryKey(),
+  name: text("name").notNull(),
+  text: text("text").notNull(),
+});
+
 export type Post = typeof posts.$inferSelect;
 export type NewPost = typeof posts.$inferInsert;
+
+export type SelectSign = typeof guestbookTable.$inferSelect;
+export type NewSign = typeof guestbookTable.$inferInsert;
